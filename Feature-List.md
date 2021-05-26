@@ -21,7 +21,7 @@ While logged in to Vertical Explorer, users will be able to perform the followin
 ## Create a Route
 * Users may create routes by going to 'Routes' (`/routes`) in the dropdown menu, then selecting 'New Route'.
 * Users will then be taken to a form that asks for a route's location, height, and difficulty.
-** Future versions of Vertical Explorer may include adding an image of the route, and marking the route as a favorite.
+* * Future versions of Vertical Explorer may include adding an image of the route, and marking the route as a favorite.
 * Upon submission of the route, users will be redirected to the `/routes` page, where they can view and access these routes.
 ## Edit a Route
 ### Favorite a Route
