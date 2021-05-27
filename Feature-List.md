@@ -26,16 +26,21 @@ While logged in to Vertical Explorer, users will be able to perform the followin
 ## Edit a Route
 * Users may edit routes by going to 'Routes' (`/routes`) in the dropdown menu, then selecting the ellipsis icon in the upper, right corner of the route they wish to edit.
 * The user will be taken to a form where they can edit their route.
-* After clicking the 'Update' button, the user will be redirected to their 'Routes' page, where their updated route will be displayed.
+* After clicking the 'Update' button, users will be redirected to their 'Routes' page, where their updated route will be displayed.
 ### Favorite a Route
-* When a user is creating or updating a route, they will be able to mark the route as a favorite.
+* When users is creating or updating a route, they will be able to mark the route as a favorite.
 * Favorite routes will be marked with a heart icon next to their name on the Routes page.
 ## Delete a Route
-* A user may delete their route by clicking on the ellipsis icon in the upper, right corner of the route they wish to delete.
-* The user will be taken to the edit route form.
+* Users may delete their route by clicking on the ellipsis icon in the upper, right corner of the route they wish to delete.
+* Users will be taken to the edit route form.
 * At the bottom of the form there will be a 'Delete Route' button that will delete that route.
 * Upon deletion, users will be redirected to their 'Routes' page, where their deleted route will no long be displayed.
 
 ## Create a Climb
+* Users may create climbs by going to 'Climb' (`/climbs`) in the dropdown menu, then selecting 'Climb'.
+* Users will then be taken to a form that asks for to name the climb, routes climbed, and optional notes about the climb.
+  * The selection of routes are imported from the user's created routes.
+* Upon submission of the climb, users will be redirected to their profile `/`, where they can view and access their climbs.
 ## Edit a Climb
+
 ## Delete a Climb
