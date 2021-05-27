@@ -42,5 +42,8 @@ While logged in to Vertical Explorer, users will be able to perform the followin
   * The selection of routes are imported from the user's created routes.
 * Upon submission of the climb, users will be redirected to their profile `/`, where they can view and access their climbs.
 ## Edit a Climb
+* Users may edit climbs by going to their Profile (`/`), and then selecting the ellipsis icon in the upper, right corner of the climb they wish to edit.
+* Users will be taken to a form where they can edit their climb.
+* After clicking the 'Update Climb' button, users will be redirected to their Profile '/', where their updated climb will be displayed.
 
 ## Delete a Climb
