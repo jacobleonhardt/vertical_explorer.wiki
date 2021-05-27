@@ -24,8 +24,17 @@ While logged in to Vertical Explorer, users will be able to perform the followin
   * Future versions of Vertical Explorer may include adding an image of the route, and marking the route as a favorite.
 * Upon submission of the route, users will be redirected to the `/routes` page, where they can view and access these routes.
 ## Edit a Route
+* Users may edit routes by going to 'Routes' (`/routes`) in the dropdown menu, then selecting the ellipsis icon in the upper, right corner of the route they wish to edit.
+* The user will be taken to a form where they can edit their route.
+* After clicking the 'Update' button, the user will be redirected to their 'Routes' page, where their updated route will be displayed.
 ### Favorite a Route
+* When a user is creating or updating a route, they will be able to mark the route as a favorite.
+* Favorite routes will be marked with a heart icon next to their name on the Routes page.
 ## Delete a Route
+* A user may delete their route by clicking on the ellipsis icon in the upper, right corner of the route they wish to delete.
+* The user will be taken to the edit route form.
+* At the bottom of the form there will be a 'Delete Route' button that will delete that route.
+* Upon deletion, users will be redirected to their 'Routes' page, where their deleted route will no long be displayed.
 
 ## Create a Climb
 ## Edit a Climb
